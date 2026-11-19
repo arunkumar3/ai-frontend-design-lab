@@ -1,7 +1,7 @@
 {
   "fetchedFor": {
-    "from": "2026-11-09",
-    "to": "2026-11-15"
+    "from": "2026-11-16",
+    "to": "2026-11-22"
   },
   "source": "tmdb",
   "releases": [
@@ -2548,6 +2548,258 @@
       "poster": "zExGyNxLwMrZJ1tqSVjVLRuEPLi.jpg",
       "posterApprox": false,
       "tmdbId": 1636756
+    },
+    {
+      "id": "tmdb-us-movie-1822873",
+      "title": "Darius Rucker: They Called Me Hootie",
+      "date": "2026-11-16",
+      "region": "US",
+      "type": "movie",
+      "platform": "hulu",
+      "language": "English",
+      "poster": "ir7EsjwI0IBknrYt7JHaKGMIrqu.jpg",
+      "posterApprox": false,
+      "tmdbId": 1822873
+    },
+    {
+      "id": "tmdb-in-movie-1827471",
+      "title": "Mike Ward: Modest",
+      "date": "2026-11-17",
+      "region": "IN",
+      "type": "movie",
+      "platform": "netflix",
+      "language": null,
+      "poster": "oB9Pcb5grM5Gk0TDWZeBZ3vHhDZ.jpg",
+      "posterApprox": false,
+      "tmdbId": 1827471
+    },
+    {
+      "id": "tmdb-us-movie-1827471",
+      "title": "Mike Ward: Modest",
+      "date": "2026-11-17",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": null,
+      "poster": "oB9Pcb5grM5Gk0TDWZeBZ3vHhDZ.jpg",
+      "posterApprox": false,
+      "tmdbId": 1827471
+    },
+    {
+      "id": "tmdb-us-series-339503",
+      "title": "The Circle",
+      "date": "2026-11-17",
+      "region": "US",
+      "type": "series",
+      "platform": "hulu",
+      "language": "English",
+      "poster": "aucWDMwWY2H6XDRaV68BZUvuDHt.jpg",
+      "posterApprox": false,
+      "tmdbId": 339503
+    },
+    {
+      "id": "tmdb-in-series-340280",
+      "title": "Gordon",
+      "date": "2026-11-18",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "wzY5EjF8X1plKUWHwIRW6eNCqFU.jpg",
+      "posterApprox": false,
+      "tmdbId": 340280
+    },
+    {
+      "id": "tmdb-us-series-340280",
+      "title": "Gordon",
+      "date": "2026-11-18",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "wzY5EjF8X1plKUWHwIRW6eNCqFU.jpg",
+      "posterApprox": false,
+      "tmdbId": 340280
+    },
+    {
+      "id": "tmdb-in-movie-1551025",
+      "title": "Guarding Stars",
+      "date": "2026-11-18",
+      "region": "IN",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "wWNizZ4IcSld3xXH1WEXziJiNJN.jpg",
+      "posterApprox": false,
+      "tmdbId": 1551025
+    },
+    {
+      "id": "tmdb-us-movie-1551025",
+      "title": "Guarding Stars",
+      "date": "2026-11-18",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "wWNizZ4IcSld3xXH1WEXziJiNJN.jpg",
+      "posterApprox": false,
+      "tmdbId": 1551025
+    },
+    {
+      "id": "tmdb-in-movie-1561834",
+      "title": "Last meal",
+      "date": "2026-11-18",
+      "region": "IN",
+      "type": "movie",
+      "platform": "prime",
+      "language": null,
+      "poster": "kdz0fHndmpFKb0iwJvauyPHRAh7.jpg",
+      "posterApprox": false,
+      "tmdbId": 1561834
+    },
+    {
+      "id": "tmdb-in-series-338656",
+      "title": "Lo Chudail Chali Sasural",
+      "date": "2026-11-18",
+      "region": "IN",
+      "type": "series",
+      "platform": "sonyliv",
+      "language": "Hindi",
+      "poster": "i7sliUK1jQkM2PvwvTjYlBaoZ69.jpg",
+      "posterApprox": false,
+      "tmdbId": 338656
+    },
+    {
+      "id": "tmdb-in-movie-1131943",
+      "title": "Madden",
+      "date": "2026-11-18",
+      "region": "IN",
+      "type": "movie",
+      "platform": "prime",
+      "language": "English",
+      "poster": "bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
+      "posterApprox": false,
+      "tmdbId": 1131943
+    },
+    {
+      "id": "tmdb-us-movie-1131943",
+      "title": "Madden",
+      "date": "2026-11-18",
+      "region": "US",
+      "type": "movie",
+      "platform": "prime",
+      "language": "English",
+      "poster": "bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
+      "posterApprox": false,
+      "tmdbId": 1131943
+    },
+    {
+      "id": "tmdb-us-series-338502",
+      "title": "Mr & Mrs Office",
+      "date": "2026-11-18",
+      "region": "US",
+      "type": "series",
+      "platform": "hulu",
+      "language": "Tamil",
+      "poster": "demMPIRzA47Px0NaNW0b1F9yxMq.jpg",
+      "posterApprox": false,
+      "tmdbId": 338502
+    },
+    {
+      "id": "tmdb-in-series-332839",
+      "title": "The Law of Beasts",
+      "date": "2026-11-18",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "9anIbazZJUteF9FLvdSsISJcNNq.jpg",
+      "posterApprox": false,
+      "tmdbId": 332839
+    },
+    {
+      "id": "tmdb-us-series-332839",
+      "title": "The Law of Beasts",
+      "date": "2026-11-18",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "9anIbazZJUteF9FLvdSsISJcNNq.jpg",
+      "posterApprox": false,
+      "tmdbId": 332839
+    },
+    {
+      "id": "tmdb-in-series-318420",
+      "title": "Valentina and the 12 Signs",
+      "date": "2026-11-18",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "ihjonCRR5gEUEH8RG2Qbk4Fy3HB.jpg",
+      "posterApprox": false,
+      "tmdbId": 318420
+    },
+    {
+      "id": "tmdb-us-series-318420",
+      "title": "Valentina and the 12 Signs",
+      "date": "2026-11-18",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "ihjonCRR5gEUEH8RG2Qbk4Fy3HB.jpg",
+      "posterApprox": false,
+      "tmdbId": 318420
+    },
+    {
+      "id": "tmdb-us-series-288120",
+      "title": "Vienna Game",
+      "date": "2026-11-18",
+      "region": "US",
+      "type": "series",
+      "platform": "hulu",
+      "language": null,
+      "poster": "eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg",
+      "posterApprox": false,
+      "tmdbId": 288120
+    },
+    {
+      "id": "tmdb-in-series-336592",
+      "title": "Win the Mall",
+      "date": "2026-11-18",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "awZejt5KgmNzqlQIReQa4vJelx4.jpg",
+      "posterApprox": false,
+      "tmdbId": 336592
+    },
+    {
+      "id": "tmdb-us-series-336592",
+      "title": "Win the Mall",
+      "date": "2026-11-18",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "awZejt5KgmNzqlQIReQa4vJelx4.jpg",
+      "posterApprox": false,
+      "tmdbId": 336592
+    },
+    {
+      "id": "tmdb-us-movie-1584779",
+      "title": "The Body in the Locker",
+      "date": "2026-11-19",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "4aBN0YZ6Jfb09fRSxyObfdSe2Ot.jpg",
+      "posterApprox": false,
+      "tmdbId": 1584779
     }
   ]
 }
