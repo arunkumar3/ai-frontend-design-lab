@@ -1,7 +1,7 @@
 {
   "fetchedFor": {
-    "from": "2026-11-16",
-    "to": "2026-11-22"
+    "from": "2026-11-23",
+    "to": "2026-11-29"
   },
   "source": "tmdb",
   "releases": [
@@ -2800,6 +2800,258 @@
       "poster": "4aBN0YZ6Jfb09fRSxyObfdSe2Ot.jpg",
       "posterApprox": false,
       "tmdbId": 1584779
+    },
+    {
+      "id": "tmdb-in-movie-1829270",
+      "title": "Chiara Ferragni: Front Facing",
+      "date": "2026-11-23",
+      "region": "IN",
+      "type": "movie",
+      "platform": "netflix",
+      "language": null,
+      "poster": "5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
+      "posterApprox": false,
+      "tmdbId": 1829270
+    },
+    {
+      "id": "tmdb-us-movie-1829270",
+      "title": "Chiara Ferragni: Front Facing",
+      "date": "2026-11-23",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": null,
+      "poster": "5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
+      "posterApprox": false,
+      "tmdbId": 1829270
+    },
+    {
+      "id": "tmdb-in-movie-1611767",
+      "title": "Clashing Through the Snow",
+      "date": "2026-11-23",
+      "region": "IN",
+      "type": "movie",
+      "platform": "prime",
+      "language": "English",
+      "poster": "95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
+      "posterApprox": false,
+      "tmdbId": 1611767
+    },
+    {
+      "id": "tmdb-us-movie-1611767",
+      "title": "Clashing Through the Snow",
+      "date": "2026-11-23",
+      "region": "US",
+      "type": "movie",
+      "platform": "prime",
+      "language": "English",
+      "poster": "95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
+      "posterApprox": false,
+      "tmdbId": 1611767
+    },
+    {
+      "id": "tmdb-in-series-339004",
+      "title": "Notebook 90s – Kadhal Flashback",
+      "date": "2026-11-23",
+      "region": "IN",
+      "type": "series",
+      "platform": "sonyliv",
+      "language": "Tamil",
+      "poster": "a7c1LwcYrRMPe5MF6JY1jP6PC5J.jpg",
+      "posterApprox": false,
+      "tmdbId": 339004
+    },
+    {
+      "id": "tmdb-in-series-340615",
+      "title": "The Trials of Karen Read",
+      "date": "2026-11-23",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+      "posterApprox": false,
+      "tmdbId": 340615
+    },
+    {
+      "id": "tmdb-us-series-340615",
+      "title": "The Trials of Karen Read",
+      "date": "2026-11-23",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+      "posterApprox": false,
+      "tmdbId": 340615
+    },
+    {
+      "id": "tmdb-us-movie-1599329",
+      "title": "All for Christmas",
+      "date": "2026-11-24",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "oGdv5eh69qZBws5vjIFJvvSH1Uz.jpg",
+      "posterApprox": false,
+      "tmdbId": 1599329
+    },
+    {
+      "id": "tmdb-in-series-171802",
+      "title": "Blade Runner 2099",
+      "date": "2026-11-24",
+      "region": "IN",
+      "type": "series",
+      "platform": "prime",
+      "language": "English",
+      "poster": "d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "posterApprox": false,
+      "tmdbId": 171802
+    },
+    {
+      "id": "tmdb-us-series-171802",
+      "title": "Blade Runner 2099",
+      "date": "2026-11-24",
+      "region": "US",
+      "type": "series",
+      "platform": "prime",
+      "language": "English",
+      "poster": "d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "posterApprox": false,
+      "tmdbId": 171802
+    },
+    {
+      "id": "tmdb-us-series-340836",
+      "title": "Dil Ki Bewafaiyaan",
+      "date": "2026-11-24",
+      "region": "US",
+      "type": "series",
+      "platform": "hulu",
+      "language": "Hindi",
+      "poster": null,
+      "posterApprox": false,
+      "tmdbId": 340836
+    },
+    {
+      "id": "tmdb-in-movie-1824177",
+      "title": "Nate Bargatze: Good for Nathan",
+      "date": "2026-11-24",
+      "region": "IN",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "fho1KwBlnQZjnup5LYNLxEGkGpn.jpg",
+      "posterApprox": false,
+      "tmdbId": 1824177
+    },
+    {
+      "id": "tmdb-us-movie-1824177",
+      "title": "Nate Bargatze: Good for Nathan",
+      "date": "2026-11-24",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "fho1KwBlnQZjnup5LYNLxEGkGpn.jpg",
+      "posterApprox": false,
+      "tmdbId": 1824177
+    },
+    {
+      "id": "tmdb-in-movie-1802703",
+      "title": "Rob Lowe: The Outsider",
+      "date": "2026-11-24",
+      "region": "IN",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
+      "posterApprox": false,
+      "tmdbId": 1802703
+    },
+    {
+      "id": "tmdb-us-movie-1802703",
+      "title": "Rob Lowe: The Outsider",
+      "date": "2026-11-24",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
+      "posterApprox": false,
+      "tmdbId": 1802703
+    },
+    {
+      "id": "tmdb-us-movie-1764131",
+      "title": "The Buffalo Miracle",
+      "date": "2026-11-24",
+      "region": "US",
+      "type": "movie",
+      "platform": "hbomax",
+      "language": "English",
+      "poster": "lBc1li9qDpMetPGfYcVcWIHeywD.jpg",
+      "posterApprox": false,
+      "tmdbId": 1764131
+    },
+    {
+      "id": "tmdb-us-movie-1280115",
+      "title": "Way of the Warrior Kid",
+      "date": "2026-11-24",
+      "region": "US",
+      "type": "movie",
+      "platform": "appletv",
+      "language": "English",
+      "poster": "atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+      "posterApprox": false,
+      "tmdbId": 1280115
+    },
+    {
+      "id": "tmdb-in-series-310209",
+      "title": "Nine to Six",
+      "date": "2026-11-25",
+      "region": "IN",
+      "type": "series",
+      "platform": "prime",
+      "language": null,
+      "poster": "1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+      "posterApprox": false,
+      "tmdbId": 310209
+    },
+    {
+      "id": "tmdb-us-series-310209",
+      "title": "Nine to Six",
+      "date": "2026-11-25",
+      "region": "US",
+      "type": "series",
+      "platform": "prime",
+      "language": null,
+      "poster": "1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+      "posterApprox": false,
+      "tmdbId": 310209
+    },
+    {
+      "id": "tmdb-us-movie-1801857",
+      "title": "A Memorable Christmas",
+      "date": "2026-11-26",
+      "region": "US",
+      "type": "movie",
+      "platform": "prime",
+      "language": "English",
+      "poster": "ApU5R6CbVpM8ZALGkGf15GbkQ7H.jpg",
+      "posterApprox": false,
+      "tmdbId": 1801857
+    },
+    {
+      "id": "tmdb-us-movie-1517409",
+      "title": "Hollywood Hells",
+      "date": "2026-11-26",
+      "region": "US",
+      "type": "movie",
+      "platform": "prime",
+      "language": "English",
+      "poster": "ogouh8BbKHOuUDdWpKpuEbLjsWg.jpg",
+      "posterApprox": false,
+      "tmdbId": 1517409
     }
   ]
 }
