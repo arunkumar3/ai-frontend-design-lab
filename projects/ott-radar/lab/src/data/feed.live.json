@@ -1,7 +1,7 @@
 {
   "fetchedFor": {
-    "from": "2026-11-23",
-    "to": "2026-11-29"
+    "from": "2026-11-30",
+    "to": "2026-12-06"
   },
   "source": "tmdb",
   "releases": [
@@ -3052,6 +3052,258 @@
       "poster": "ogouh8BbKHOuUDdWpKpuEbLjsWg.jpg",
       "posterApprox": false,
       "tmdbId": 1517409
+    },
+    {
+      "id": "tmdb-in-series-344186",
+      "title": "Melbourne Mates",
+      "date": "2026-11-30",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": "Telugu",
+      "poster": "nk6rU7Nn0UjEsioAV8zh2O5MGgY.jpg",
+      "posterApprox": false,
+      "tmdbId": 344186
+    },
+    {
+      "id": "tmdb-us-series-344186",
+      "title": "Melbourne Mates",
+      "date": "2026-11-30",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": "Telugu",
+      "poster": "nk6rU7Nn0UjEsioAV8zh2O5MGgY.jpg",
+      "posterApprox": false,
+      "tmdbId": 344186
+    },
+    {
+      "id": "tmdb-in-series-337600",
+      "title": "The Boy Who Stole Billions",
+      "date": "2026-11-30",
+      "region": "IN",
+      "type": "series",
+      "platform": "prime",
+      "language": "English",
+      "poster": "hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
+      "posterApprox": false,
+      "tmdbId": 337600
+    },
+    {
+      "id": "tmdb-us-series-337600",
+      "title": "The Boy Who Stole Billions",
+      "date": "2026-11-30",
+      "region": "US",
+      "type": "series",
+      "platform": "prime",
+      "language": "English",
+      "poster": "hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
+      "posterApprox": false,
+      "tmdbId": 337600
+    },
+    {
+      "id": "tmdb-us-movie-1844859",
+      "title": "The Wonderful World of Disney: Holiday Spectacular",
+      "date": "2026-11-30",
+      "region": "US",
+      "type": "movie",
+      "platform": "disneyplus",
+      "language": "English",
+      "poster": "AtNCnJYup5WMlNiEdzlikrMUkhb.jpg",
+      "posterApprox": false,
+      "tmdbId": 1844859
+    },
+    {
+      "id": "tmdb-in-series-340862",
+      "title": "Collect & Praise",
+      "date": "2026-12-01",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "xUoJkZ4zNYdMD8XrAAnSnTKYTv3.jpg",
+      "posterApprox": false,
+      "tmdbId": 340862
+    },
+    {
+      "id": "tmdb-us-series-340862",
+      "title": "Collect & Praise",
+      "date": "2026-12-01",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "xUoJkZ4zNYdMD8XrAAnSnTKYTv3.jpg",
+      "posterApprox": false,
+      "tmdbId": 340862
+    },
+    {
+      "id": "tmdb-in-series-294607",
+      "title": "Trinity",
+      "date": "2026-12-01",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "posterApprox": false,
+      "tmdbId": 294607
+    },
+    {
+      "id": "tmdb-us-series-294607",
+      "title": "Trinity",
+      "date": "2026-12-01",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "posterApprox": false,
+      "tmdbId": 294607
+    },
+    {
+      "id": "tmdb-in-movie-1588626",
+      "title": "In a Holidaze",
+      "date": "2026-12-02",
+      "region": "IN",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+      "posterApprox": false,
+      "tmdbId": 1588626
+    },
+    {
+      "id": "tmdb-us-movie-1588626",
+      "title": "In a Holidaze",
+      "date": "2026-12-02",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+      "posterApprox": false,
+      "tmdbId": 1588626
+    },
+    {
+      "id": "tmdb-in-series-341091",
+      "title": "The Good Boss",
+      "date": "2026-12-02",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
+      "posterApprox": false,
+      "tmdbId": 341091
+    },
+    {
+      "id": "tmdb-us-series-341091",
+      "title": "The Good Boss",
+      "date": "2026-12-02",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
+      "posterApprox": false,
+      "tmdbId": 341091
+    },
+    {
+      "id": "tmdb-in-movie-1137888",
+      "title": "The Man with the Bag",
+      "date": "2026-12-02",
+      "region": "IN",
+      "type": "movie",
+      "platform": "prime",
+      "language": "English",
+      "poster": "s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "posterApprox": false,
+      "tmdbId": 1137888
+    },
+    {
+      "id": "tmdb-us-movie-1137888",
+      "title": "The Man with the Bag",
+      "date": "2026-12-02",
+      "region": "US",
+      "type": "movie",
+      "platform": "prime",
+      "language": "English",
+      "poster": "s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "posterApprox": false,
+      "tmdbId": 1137888
+    },
+    {
+      "id": "tmdb-in-series-343798",
+      "title": "World War II: Behind Enemy Lines",
+      "date": "2026-12-02",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+      "posterApprox": false,
+      "tmdbId": 343798
+    },
+    {
+      "id": "tmdb-us-series-343798",
+      "title": "World War II: Behind Enemy Lines",
+      "date": "2026-12-02",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+      "posterApprox": false,
+      "tmdbId": 343798
+    },
+    {
+      "id": "tmdb-us-movie-1479018",
+      "title": "Art of Murder",
+      "date": "2026-12-03",
+      "region": "US",
+      "type": "movie",
+      "platform": "prime",
+      "language": "English",
+      "poster": "ysRgGnsEhzCLjV9bBNtDxQU1lze.jpg",
+      "posterApprox": false,
+      "tmdbId": 1479018
+    },
+    {
+      "id": "tmdb-in-movie-1737773",
+      "title": "Srimathi",
+      "date": "2026-12-04",
+      "region": "IN",
+      "type": "movie",
+      "platform": "zee5",
+      "language": "Telugu",
+      "poster": "qhiTtaV29vfqfWP3PIo4pQkXmL3.jpg",
+      "posterApprox": false,
+      "tmdbId": 1737773
+    },
+    {
+      "id": "tmdb-in-movie-1771556",
+      "title": "Tandob",
+      "date": "2026-12-04",
+      "region": "IN",
+      "type": "movie",
+      "platform": "zee5",
+      "language": "Bengali",
+      "poster": "vNIZoxLetRgVd9QSW6ahzrMPaEO.jpg",
+      "posterApprox": false,
+      "tmdbId": 1771556
+    },
+    {
+      "id": "tmdb-us-movie-1449004",
+      "title": "Paid in Blood",
+      "date": "2026-12-05",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": null,
+      "poster": "iB5nwpmZC4RHXFhOJyv9iaw5Pda.jpg",
+      "posterApprox": false,
+      "tmdbId": 1449004
     }
   ]
 }
