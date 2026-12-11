@@ -1,7 +1,7 @@
 {
   "fetchedFor": {
-    "from": "2026-11-30",
-    "to": "2026-12-06"
+    "from": "2026-12-07",
+    "to": "2026-12-13"
   },
   "source": "tmdb",
   "releases": [
@@ -3304,6 +3304,174 @@
       "poster": "iB5nwpmZC4RHXFhOJyv9iaw5Pda.jpg",
       "posterApprox": false,
       "tmdbId": 1449004
+    },
+    {
+      "id": "tmdb-us-movie-1794619",
+      "title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
+      "date": "2026-12-07",
+      "region": "US",
+      "type": "movie",
+      "platform": "hulu",
+      "language": "English",
+      "poster": "6BAqdf1uruwlLPm1uu2xkR608V4.jpg",
+      "posterApprox": false,
+      "tmdbId": 1794619
+    },
+    {
+      "id": "tmdb-us-series-343119",
+      "title": "Men v Food",
+      "date": "2026-12-08",
+      "region": "US",
+      "type": "series",
+      "platform": "hbomax",
+      "language": "English",
+      "poster": "tDgnOdsCELJyHgou4kLVCz8BiPM.jpg",
+      "posterApprox": false,
+      "tmdbId": 343119
+    },
+    {
+      "id": "tmdb-in-series-345207",
+      "title": "4U.dou",
+      "date": "2026-12-09",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+      "posterApprox": false,
+      "tmdbId": 345207
+    },
+    {
+      "id": "tmdb-in-series-336605",
+      "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+      "date": "2026-12-09",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+      "posterApprox": false,
+      "tmdbId": 336605
+    },
+    {
+      "id": "tmdb-us-series-336605",
+      "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+      "date": "2026-12-09",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+      "posterApprox": false,
+      "tmdbId": 336605
+    },
+    {
+      "id": "tmdb-in-series-336108",
+      "title": "Grifters",
+      "date": "2026-12-09",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+      "posterApprox": false,
+      "tmdbId": 336108
+    },
+    {
+      "id": "tmdb-us-series-336108",
+      "title": "Grifters",
+      "date": "2026-12-09",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+      "posterApprox": false,
+      "tmdbId": 336108
+    },
+    {
+      "id": "tmdb-in-movie-1866031",
+      "title": "Sing: Holiday Dance-Off",
+      "date": "2026-12-09",
+      "region": "IN",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "brXnS6gHNbSG5ajHwZc2taFLhh1.jpg",
+      "posterApprox": false,
+      "tmdbId": 1866031
+    },
+    {
+      "id": "tmdb-us-movie-1866031",
+      "title": "Sing: Holiday Dance-Off",
+      "date": "2026-12-09",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "brXnS6gHNbSG5ajHwZc2taFLhh1.jpg",
+      "posterApprox": false,
+      "tmdbId": 1866031
+    },
+    {
+      "id": "tmdb-in-series-338215",
+      "title": "The Riot",
+      "date": "2026-12-09",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+      "posterApprox": false,
+      "tmdbId": 338215
+    },
+    {
+      "id": "tmdb-us-series-338215",
+      "title": "The Riot",
+      "date": "2026-12-09",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+      "posterApprox": false,
+      "tmdbId": 338215
+    },
+    {
+      "id": "tmdb-in-movie-1432706",
+      "title": "Bury the Devil",
+      "date": "2026-12-10",
+      "region": "IN",
+      "type": "movie",
+      "platform": "prime",
+      "language": "English",
+      "poster": "yQ3GeVsebrhOPIBhIdoSslbndEv.jpg",
+      "posterApprox": false,
+      "tmdbId": 1432706
+    },
+    {
+      "id": "tmdb-us-movie-1386749",
+      "title": "Merry Missed Connection",
+      "date": "2026-12-10",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "qoLCxXu3di0bHxwsTMxzcpRoq9s.jpg",
+      "posterApprox": false,
+      "tmdbId": 1386749
+    },
+    {
+      "id": "tmdb-in-movie-303313",
+      "title": "Rayavalasa",
+      "date": "2026-12-11",
+      "region": "IN",
+      "type": "movie",
+      "platform": "zee5",
+      "language": "Telugu",
+      "poster": "pj2zb8GeIhX73O2r0Yl7bawenW0.jpg",
+      "posterApprox": false,
+      "tmdbId": 303313
     }
   ]
 }
