@@ -1,7 +1,7 @@
 {
   "fetchedFor": {
-    "from": "2026-12-07",
-    "to": "2026-12-13"
+    "from": "2026-12-14",
+    "to": "2026-12-20"
   },
   "source": "tmdb",
   "releases": [
@@ -3472,6 +3472,186 @@
       "poster": "pj2zb8GeIhX73O2r0Yl7bawenW0.jpg",
       "posterApprox": false,
       "tmdbId": 303313
+    },
+    {
+      "id": "tmdb-us-series-342304",
+      "title": "90 Day: Florida",
+      "date": "2026-12-14",
+      "region": "US",
+      "type": "series",
+      "platform": "hbomax",
+      "language": "English",
+      "poster": "znxAJdIsw5HEh2X8NZ4Bz4dI9ZU.jpg",
+      "posterApprox": false,
+      "tmdbId": 342304
+    },
+    {
+      "id": "tmdb-in-series-344150",
+      "title": "Good Morning STARTO",
+      "date": "2026-12-14",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+      "posterApprox": false,
+      "tmdbId": 344150
+    },
+    {
+      "id": "tmdb-us-series-344150",
+      "title": "Good Morning STARTO",
+      "date": "2026-12-14",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": null,
+      "poster": "aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+      "posterApprox": false,
+      "tmdbId": 344150
+    },
+    {
+      "id": "tmdb-us-movie-1761050",
+      "title": "5 -Our Time as ARASHI-",
+      "date": "2026-12-15",
+      "region": "US",
+      "type": "movie",
+      "platform": "prime",
+      "language": null,
+      "poster": "pVFEnFA4IaR5cbexH4e4fyqJyYX.jpg",
+      "posterApprox": false,
+      "tmdbId": 1761050
+    },
+    {
+      "id": "tmdb-in-series-331822",
+      "title": "Sunshine Girls",
+      "date": "2026-12-15",
+      "region": "IN",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+      "posterApprox": false,
+      "tmdbId": 331822
+    },
+    {
+      "id": "tmdb-us-series-331822",
+      "title": "Sunshine Girls",
+      "date": "2026-12-15",
+      "region": "US",
+      "type": "series",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+      "posterApprox": false,
+      "tmdbId": 331822
+    },
+    {
+      "id": "tmdb-in-movie-1620662",
+      "title": "The Champs",
+      "date": "2026-12-15",
+      "region": "IN",
+      "type": "movie",
+      "platform": "netflix",
+      "language": null,
+      "poster": "dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
+      "posterApprox": false,
+      "tmdbId": 1620662
+    },
+    {
+      "id": "tmdb-us-movie-1620662",
+      "title": "The Champs",
+      "date": "2026-12-15",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": null,
+      "poster": "dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
+      "posterApprox": false,
+      "tmdbId": 1620662
+    },
+    {
+      "id": "tmdb-in-movie-1831555",
+      "title": "A Deadly Affair: The Pamela Smart Story",
+      "date": "2026-12-16",
+      "region": "IN",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+      "posterApprox": false,
+      "tmdbId": 1831555
+    },
+    {
+      "id": "tmdb-us-movie-1831555",
+      "title": "A Deadly Affair: The Pamela Smart Story",
+      "date": "2026-12-16",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+      "posterApprox": false,
+      "tmdbId": 1831555
+    },
+    {
+      "id": "tmdb-in-movie-1559982",
+      "title": "Give Me Some Sugah",
+      "date": "2026-12-16",
+      "region": "IN",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "posterApprox": false,
+      "tmdbId": 1559982
+    },
+    {
+      "id": "tmdb-us-movie-1559982",
+      "title": "Give Me Some Sugah",
+      "date": "2026-12-16",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": "English",
+      "poster": "vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "posterApprox": false,
+      "tmdbId": 1559982
+    },
+    {
+      "id": "tmdb-in-movie-1760714",
+      "title": "The Faithful Gathering",
+      "date": "2026-12-16",
+      "region": "IN",
+      "type": "movie",
+      "platform": "netflix",
+      "language": null,
+      "poster": "2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
+      "posterApprox": false,
+      "tmdbId": 1760714
+    },
+    {
+      "id": "tmdb-us-movie-1760714",
+      "title": "The Faithful Gathering",
+      "date": "2026-12-16",
+      "region": "US",
+      "type": "movie",
+      "platform": "netflix",
+      "language": null,
+      "poster": "2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
+      "posterApprox": false,
+      "tmdbId": 1760714
+    },
+    {
+      "id": "tmdb-us-movie-1649720",
+      "title": "Almost Home",
+      "date": "2026-12-18",
+      "region": "US",
+      "type": "movie",
+      "platform": "prime",
+      "language": null,
+      "poster": "7V30HOar2RCxep386FYV6r8KGHr.jpg",
+      "posterApprox": false,
+      "tmdbId": 1649720
     }
   ]
 }
